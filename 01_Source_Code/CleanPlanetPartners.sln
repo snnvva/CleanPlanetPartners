@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanPlanetPartners", "CleanPlanetPartners\CleanPlanetPartners.csproj", "{44AA5DA6-CD89-4188-B30D-09C4C27F82C3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+	ProjectSection(SolutionItems) = preProject
+		CleanPlanetPartners\clean_planet.ico = CleanPlanetPartners\clean_planet.ico
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanPlanetPartners.UnitTests", "CleanPlanetPartners.UnitTests\CleanPlanetPartners.UnitTests.csproj", "{10C414EB-B0CB-4EEB-B3CC-1E0355406485}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44AA5DA6-CD89-4188-B30D-09C4C27F82C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44AA5DA6-CD89-4188-B30D-09C4C27F82C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44AA5DA6-CD89-4188-B30D-09C4C27F82C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44AA5DA6-CD89-4188-B30D-09C4C27F82C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10C414EB-B0CB-4EEB-B3CC-1E0355406485}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10C414EB-B0CB-4EEB-B3CC-1E0355406485}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10C414EB-B0CB-4EEB-B3CC-1E0355406485}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10C414EB-B0CB-4EEB-B3CC-1E0355406485}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BAEA495C-1714-41D5-A3FC-E468AEDDEAB9}
+	EndGlobalSection
+EndGlobal
